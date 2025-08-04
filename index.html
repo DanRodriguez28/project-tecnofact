@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TecnoFact - Tecnología en Facturación Tecnológica</title>
+    <!-- JOSEFINE SANS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+    <!-- CUSTOM CSS -->
+    <link rel="stylesheet" href="./style.css">
+    <!-- SWIPER JS -->
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="icon" href="./images/logo.png">
+</head>
+
+<body>
+    <nav class="nav" id="nav">
+        <a class="nav__image" href="https://www.tecnofact.mx/">
+            <img src="./images/logo.png" alt="">
+            <img src="./images/tecnofact.png" alt="">
+        </a>
+        <ul class="nav__options" id="navOptions">
+            <li>
+                <button>
+                    <p>Servicios</p>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div>
+                    <a href="./servicios/app-tecnofact"><p>App TecnoFact</p></a>
+                    <a href="./servicios/api-rest-tecnofact"><p>API REST TecnoFact</p></a>
+                    <a href="./servicios/timbraxpress"><p>TimbraXpress</p></a>
+                    <a href="./servicios/planes"><p>Planes</p></a>
+                </div>
+            </li>
+            <li>
+                <button>
+                    <p>Blog y Noticias</p>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div>
+                    <a href="./blog/home"><p>Blog</p></a>
+                    <a href="./noticias/home"><p>Noticias</p></a>
+                </div>
+            </li>
+            <li>
+                <a href="./testimonios"><p>Testimonios</p></a>
+            </li>
+            <li>
+                <button>
+                    <p>Sobre Nosotros</p>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div>
+                    <a href="./nosotros"><p>¿Quiénes Somos?</p></a>
+                    <a href="./faq"><p>FAQ's</p></a>
+                    <a href="./contacto"><p>Contáctanos</p></a>
+                </div>
+            </li>
+        </ul>
+        <a href="./signup" class="nav__log">Regístrate <i class="fa-solid fa-arrow-right"></i></a>
+        <i class="fa-solid fa-bars" id="navBars"></i>
+    </nav>
+    <div class="landing__home">
+        <div class="landing__homeContainer">
+            <div class="numbers">
+                <span class="active" id="num1">1</span>
+                <span id="num2">2</span>
+                <span id="num3">3</span>
+            </div>
+            <div class="sections">
+                <section class="section" id="section1">
+                <h2>Automatiza sin complicaciones</h2>
+                <p>Olvídate del papeleo y de procesos lentos. TecnoFact automatiza cada paso para que emitas, gestiones y timbres en segundos.</p>
+                <a href="./signup">Regístrate <i class="fa-solid fa-arrow-right"></i></a>
+                </section>
+
+                <section class="section" id="section2">
+                <h2>Cumple sin preocuparte</h2>
+                <p>Nuestra plataforma se adapta a las actualizaciones fiscales para que estés al día sin mover un dedo. Lo legal, lo hacemos simple.</p>
+                <a href="./signup">Regístrate <i class="fa-solid fa-arrow-right"></i></a>
+                </section>
+
+                <section class="section" id="section3">
+                <h2>Escala sin límites</h2>
+                <p>Desde un pequeño negocio hasta grandes operaciones, TecnoFact te ofrece control total, personalización y rendimiento sin techo.</p>
+                <a href="./signup">Regístrate <i class="fa-solid fa-arrow-right"></i></a>
+                </section>
+            </div>
+        </div>
+    </div>
+    <div class="landing__tecnofact">
+        <div class="landing__tecnofactVideo">
+            <div class="landing__tecnofactVideo-blob">
+                <video src="./videos/team.mp4" muted loop autoplay></video>
+            </div>
+        </div>
+        <div class="landing__tecnofactText">
+            <h2>Bienvenido a <span>TecnoFact</span>: tu facturación digital <span>sin límites</span></h2>
+            <p>En TecnoFact simplificamos lo complejo. Nuestro sistema te permite emitir, gestionar y automatizar tus facturas de forma rápida, segura y 100% legal. Ya seas un emprendedor o una gran empresa, aquí encuentras eficiencia sin enredos.</p>
+            <div class="landing__tecnofactText-action">
+                <a href="">Regístrate <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="tel:669 454 0439"><i class="fa-solid fa-phone"></i> <p>Llámanos</p></a>
+            </div>
+        </div>
+    </div>
+    <div class="landing__stats">
+        <div>
+            <span>5+</span>
+            <p>Años de Experiencia</p>
+        </div>
+        <div>
+            <span>200+</span>
+            <p>PYMES ya confían en nosotros</p>
+        </div>
+        <div>
+            <span>250+</span>
+            <p>Clientes Satisfechos</p>
+        </div>
+        <div>
+            <span>2000+</span>
+            <p>Facturas generadas mensualmente</p>
+        </div>
+    </div>
+    <div class="landing__solucion">
+        <h2>TecnoFact la <span>solución ideal</span> para tu negocio</h2>
+        <p>Nuestra plataforma está diseñada para simplificar cada aspecto del proceso de facturación electrónica: desde la emisión de CFDI hasta la gestión de nóminas, retenciones y complementos.</p>
+        <div class="landing__solucionOptions">
+            <div class="landing__solucionOptions-options One">
+                <div>
+                    <i class="fa-solid fa-microchip"></i>
+                    <span>Integración Multipack</span>
+                    <p>Conectada a los 10 principales PACs de México, TecnoFact te ofrece la flexibilidad de elegir el proveedor de timbrado que mejor se adapte a tus necesidades, garantizando disponibilidad, eficiencia y opciones diversificadas para tus operaciones fiscales.</p>
+                </div>
+                <div>
+                    <i class="fa-solid fa-file-lines"></i>
+                    <span>Emisión de Facturas Instantáneas</span>
+                    <p>Genera y envía tus facturas electrónicas en segundos, cumpliendo con todas las normativas fiscales.</p>
+                </div>
+            </div>
+            <div class="landing__solucionOptions-options">
+                <img src="./images/Diseno-Computadora.png" alt="">
+            </div>
+            <div class="landing__solucionOptions-options One">
+                <div>
+                    <i class="fa-solid fa-check-to-slot"></i>
+                    <span>Validación Automática</span>
+                    <p>Con nuestra conexión directa al SAT, aseguras la validez de tus comprobantes y cumples con las normativas fiscales.</p>
+                </div>
+                <div>
+                    <i class="fa-solid fa-boxes-stacked"></i>
+                    <span>Recepción y Almacenamiento Organizado</span>
+                    <p>Centraliza la gestión de todas tus facturas entrantes en un solo lugar.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="landing__plans">
+        <h2>Elije el plan <span>perfecto</span> para ti</h2>
+        <div class="swiper">
+            <div class="slider-wrapper">
+                <div class="card-list swiper-wrapper">
+                    <div class="card-item swiper-slide">
+                        <div>
+                            <span>Básico</span>
+                            <p><i class="fa-solid fa-circle-check"></i> Sin vigencia</p>
+                            <p><i class="fa-solid fa-circle-check"></i> 30 Timbres</p>
+                            <p><span>Perfecto para:</span> Pequeñas empresas que necesitan una solución accesible y básica para cumplir con las obligaciones fiscales.</p>
+                            <a href=""><p>Adquirir Producto</p></a>
+                            <span>200$</span>
+                        </div>
+                    </div>
+                    <div class="card-item swiper-slide">
+                        <div>
+                            <span>Intermedio</span>
+                            <p><i class="fa-solid fa-circle-check"></i> Sin vigencia</p>
+                            <p><i class="fa-solid fa-circle-check"></i> 60 Timbres</p>
+                            <p><span>Perfecto para:</span> Empresas medianas que requieren mayor capacidad de timbrado y soporte sin complicaciones.</p>
+                            <a href=""><p>Adquirir Producto</p></a>
+                            <span>$300</span>
+                        </div>
+                    </div>
+                    <div class="card-item swiper-slide">
+                        <div>
+                            <span>Avanzado</span>
+                            <p><i class="fa-solid fa-circle-check"></i> Sin vigencia</p>
+                            <p><i class="fa-solid fa-circle-check"></i> 120 Timbres</p>
+                            <p><span>Perfecto para:</span> Empresas en expansión que requieren mayor volumen de facturación y un control más preciso de sus transacciones.</p>
+                            <a href=""><p>Adquirir Producto</p></a>
+                            <span>$450</span>
+                        </div>
+                    </div>
+                    <div class="card-item swiper-slide">
+                        <div>
+                            <span>Profesional</span>
+                            <p><i class="fa-solid fa-circle-check"></i> Sin vigencia</p>
+                            <p><i class="fa-solid fa-circle-check"></i> 250 Timbres</p>
+                            <p><span>Perfecto para:</span> Profesionales y empresas que requieren mayor capacidad de facturación y un servicio eficiente para gestionar grandes volúmenes de datos fiscales.</p>
+                            <a href=""><p>Adquirir Producto</p></a>
+                            <span>$700</span>
+                        </div>
+                    </div>
+                    <div class="card-item swiper-slide">
+                        <div>
+                            <span>Empresarial</span>
+                            <p><i class="fa-solid fa-circle-check"></i> Sin vigencia</p>
+                            <p><i class="fa-solid fa-circle-check"></i> 500 Timbres</p>
+                            <p><span>Perfecto para:</span> Empresas que manejan un volumen considerable de facturación y buscan un servicio ágil y eficiente para cumplir con sus necesidades fiscales</p>
+                            <a href=""><p>Adquirir Producto</p></a>
+                            <span>$1000</span>
+                        </div>
+                    </div>
+                    <div class="card-item swiper-slide">
+                        <div>
+                            <span>Corporativo</span>
+                            <p><i class="fa-solid fa-circle-check"></i> Sin vigencia</p>
+                            <p><i class="fa-solid fa-circle-check"></i> 1000 Timbres</p>
+                            <p><span>Perfecto para:</span> Grandes empresas con operaciones complejas que requieren un servicio de timbrado eficiente, rápido y confiable</p>
+                            <a href=""><p>Adquirir Producto</p></a>
+                            <span>$1900</span>
+                        </div>
+                    </div>
+                    <div class="card-item swiper-slide">
+                        <div>
+                            <span>Premium</span>
+                            <p><i class="fa-solid fa-circle-check"></i> Sin vigencia</p>
+                            <p><i class="fa-solid fa-circle-check"></i> 2000 Timbres</p>
+                            <p><span>Perfecto para:</span> Grandes corporaciones que necesitan capacidad de timbrado masivo, con un servicio de alta calidad y eficienccia</p>
+                            <a href=""><p>Adquirir Producto</p></a>
+                            <span>$3000</span>
+                        </div>
+                    </div>
+                    <div class="card-item swiper-slide">
+                        <div>
+                            <span>Mega</span>
+                            <p><i class="fa-solid fa-circle-check"></i> Sin vigencia</p>
+                            <p><i class="fa-solid fa-circle-check"></i> 5000 Timbres</p>
+                            <p><span>Perfecto para:</span> Empresas de gran tamaño que manejan una gran cantidad de transacciones y requieren una solución flexible y sin restricciones.</p>
+                            <a href=""><p>Adquirir Producto</p></a>
+                            <span>$6300</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+                <div class="swiper-slide-button swiper-button-prev"></div>
+                <div class="swiper-slide-button swiper-button-next"></div>
+            </div>
+        </div>
+    </div>
+    <div class="landing__modulos">
+        <h2>Todos los <span>módulos</span> en una sola plataforma</h2>
+        <p>En TecnoFact, nos dedicamos a innovar en la facturación electrónica, simplificando procesos y asegurando el cumplimiento fiscal.</p>
+        <div class="landing__modulosOptions">
+            <div class="landing__modulosOptions-options">
+                <img src="./images/ico-blanco-factura.png" alt="">
+                <span>Emisión CFDI</span>
+                <p>Genera tus comprobantes fiscales digitales de forma rápida y segura. Cumple con los requisitos del SAT y mantén tu facturación al día con un proceso sencillo y automatizado.</p>
+                <a href="">Conocer Planes</a>
+            </div>
+            <div class="landing__modulosOptions-options">
+                <img src="./images/ico-descarga.png" alt="">
+                <span>Descarga CFDI</span>
+                <p>Accede y descarga tus facturas electrónicas en cualquier momento. Organiza tu contabilidad con facilidad y mantén todos tus comprobantes al alcance de un clic.</p>
+                <a href="">Conocer Planes</a>
+            </div>
+            <div class="landing__modulosOptions-options">
+                <img src="./images/ico-blanco-validacion.png" alt="">
+                <span>Validación CFDI</span>
+                <p>Confirma que tu factura sea válida y cumpla con los requisitos del SAT en segundos.</p>
+                <a href="">Conocer Planes</a>
+            </div>
+            <div class="landing__modulosOptions-options">
+                <img src="./images/ico-blanco-recepcion.png" alt="">
+                <span>Recepción CFDI</span>
+                <p>Comprueba que tus facturas sean auténticas y estén vigentes. Evita errores y cumple con el SAT en solo unos segundos.</p>
+                <a href="">Conocer Planes</a>
+            </div>
+        </div>
+    </div>
+    <div class="landing__testimonios">
+        <h2>Empresas que <span>confían</span> en nuestro poder digital</h2>
+        <div class="landing__testimoniosOptions">
+            <div class="landing__testimoniosOptions-options">
+                <img src="./images/testimonio1.png" alt="">
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Inventore quibusdam obcaecati sit perferendis! Minus, voluptatem? Numquam alias necessitatibus</p>
+            </div>
+            <div class="landing__testimoniosOptions-options">
+                <img src="./images/testimonio2.png" alt="">
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Inventore quibusdam obcaecati sit perferendis! Minus, voluptatem? Numquam alias necessitatibus</p>
+            </div>
+            <div class="landing__testimoniosOptions-options">
+                <img src="./images/testimonio3.png" alt="">
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Inventore quibusdam obcaecati sit perferendis! Minus, voluptatem? Numquam alias necessitatibus</p>
+            </div>
+        </div>
+        <a href="">Historias de Éxito</a>
+    </div>
+    <div class="landing__product">
+        <h2>¡Lo que hace <span>TecnoFact</span> puede hacer por tí!</h2>
+        <div class="landing__productOptions">
+            <span>App TecnoFact</span>
+            <p>La solución integral en facturación electrónica, con emisión personalizada de comprobantes y un diseño intuitivo para simplificar tus procesos fiscales en un solo lugar.</p>
+            <a href="">Solicitar Servicio</a>
+        </div>
+        <div class="landing__productOptions-two">
+            <div>
+                <span>API REST TecnoFact</span>
+                <p>Optimiza tu facturación con TimbraAPI: una API REST multipac para emitir, cancelar y gestionar CFDI desde una sola plataforma, con control total y escalabilidad.</p>
+                <a href="">Solicitar Servicio</a>
+            </div>
+            <div>
+                <span>TimbraXpress</span>
+                <p>TimbraXpress es el autofacturador ideal para sistemas POS: rápido, automatizado, personalizable y siempre en regla con el SAT.</p>
+                <a href="">Solicitar Servicio</a>
+            </div>
+        </div>
+    </div>
+    <div class="landing__flexibilidad">
+        <h2>Flexibilidad total con <span>tecnología multipack</span></h2>
+        <div class="landing__flexibilidadContainer">
+            <img class="flexibilidad__center" src="./images/Conexion.png" alt="">
+            <img class="rotateOne" src="./images/img-2.png" alt="">
+            <img class="rotateTwo" src="./images/img-3.png" alt="">
+            <img class="rotateThree" src="./images/img-4.png" alt="">
+            <img class="rotateFour" src="./images/img-5.png" alt="">
+            <img class="rotateFive" src="./images/img-6.png" alt="">
+            <img class="rotateSix" src="./images/img-7.png" alt="">
+            <img class="rotateSeven" src="./images/img-8.png" alt="">
+            <img class="rotateEight" src="./images/img-9.png" alt="">
+        </div>
+    </div>
+    <div class="social">
+        <a href="https://www.facebook.com/share/19cz3yHhsj/" target="_blank">
+            <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <a href="" target="_blank">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="mailto:contacto@tecnofact.mx">
+            <i class="fa-solid fa-envelope"></i>
+        </a>
+        <a href="https://maps.app.goo.gl/tTSdxdy8j3iTa6Hv5" target="_blank">
+            <i class="fa-solid fa-location-dot"></i>
+        </a>
+    </div>
+    <div class="socialTwo">
+        <a href="https://api.whatsapp.com/send/?phone=5216692762770&text=Hola+%2ATecnoFact%2A.+Necesito+m%C3%A1s+informaci%C3%B3n!&type=phone_number&app_absent=0" target="_blank">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <a href="tel:669 454 0439">
+            <i class="fa-solid fa-phone"></i>
+        </a>
+    </div>
+    <footer class="footer">
+        <a class="footer__logo" href="">
+            <img src="./images/logo.png" alt="">
+            <img src="./images/tecnofact.png" alt="">
+        </a>
+        <div class="footer__link">
+            <div>
+                <img src="./images/logo.png" alt="TecnoFact Logo">
+                <p>La solución integral para la facturación electrónica.</p>
+                <form action="">
+                    <input type="email" placeholder="Ingresa tu correo electrónico">
+                    <input type="submit" value="Suscribir">
+                </form>
+            </div>
+            <div>
+                <span>Servicios</span>
+                <a href="./servicios/app-tecnofact">App TecnoFact</a>
+                <a href="./servicios/api-rest-tecnofact">API REST TecnoFact</a>
+                <a href="./servicios/timbraxpress">TimbraXpress</a>
+                <a href="./servicios/planes">Planes</a>
+            </div>
+            <div>
+                <span>Sobre Nosotros</span>
+                <a href="./nosotros">¿Quiénes Somos?</a>
+                <a href="./contacto">Contáctanos</a>
+                <a href="./testimonios">Testimonios</a>
+                <a href="./faq">FAQ's</a>
+            </div>
+            <div>
+                <span>Legal</span>
+                <a href="./legal/terminos-y-condiciones">Terminos y Condiciones</a>
+                <a href="./legal/politicas-de-cookies">Políticas de Cookies</a>
+                <a href="./legal/politicas-de-privacidad">Políticas de Privacidad</a>
+            </div>
+        </div>
+        <p class="footer__copy">© 2025 Servicios de Facturación Electrónica y Software del Pacífico S. de R.L de C.V.</p>
+    </footer>
+
+    <!-- CUSTOM JS -->
+    <script type="module">
+        import Swiper from 'https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.mjs'
+
+        const swiper = new Swiper('.slider-wrapper', {
+
+        loop: true,
+        grabCursor: true,
+        spaceBetween: 30,
+
+        // If we need pagination
+        pagination: {
+        el: '.swiper-pagination',
+        },
+
+        // Navigation arrows
+        navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+        },
+
+        breakpoints: {
+        0: {
+            slidesPerView: 1
+        },
+        620: {
+            slidesPerView: 2
+        },
+        1024:{
+            slidesPerView: 3
+        },
+        1440:{
+            slidesPerView: 4
+        },
+        }
+
+    })
+    </script>
+    <script src="./main.js"></script>
+    <script>
+    window.onload = function () {
+        const duration = 20000; // duración total de la animación
+        const numbers = [
+            document.getElementById("num1"),
+            document.getElementById("num2"),
+            document.getElementById("num3")
+        ];
+
+        const startTime = performance.now(); // punto de inicio
+
+        function updateActiveSection() {
+            const now = performance.now();
+            const elapsed = (now - startTime) % duration;
+
+            let activeIndex = 0;
+            if (elapsed < 6200) {
+                activeIndex = 0;
+            } else if (elapsed < 13200) {
+                activeIndex = 1;
+            } else {
+                activeIndex = 2;
+            }
+
+            numbers.forEach((num, index) => {
+                num.classList.toggle("active", index === activeIndex);
+            });
+        }
+
+        setInterval(updateActiveSection, 100); // actualiza cada 0.1s
+    };
+    </script>
+
+
+
+</body>
+</html>
